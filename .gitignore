@@ -18,6 +18,10 @@ yarn-error.log*
 
 # env files
 .env*
+!.env.example
+
+# supabase cli cache
+supabase/.temp/
 
 # vercel
 .vercel

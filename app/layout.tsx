@@ -1,15 +1,23 @@
 import type React from "react"
-import "./globals.css"
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import { Caveat, Inter } from "next/font/google"
+import "./globals.css"
 
-const inter = Inter({ subsets: ["latin"] })
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+})
+
+const caveat = Caveat({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-hand",
+})
 
 export const metadata: Metadata = {
-  title: "Ashwin Adhikari Portfolio",
-  description: "Professional portfolio of Ashwin Adhikari, a Software QA Engineer with 2 years of experience",
-    generator: 'v0.dev',
-    icons :  "/favicon.ico"
+  title: "Ashwin Adhikari — QA Engineer",
+  description:
+    "Portfolio of Ashwin Adhikari, a software QA engineer focused on manual testing, API testing, automation, and continuous learning.",
 }
 
 export default function RootLayout({
@@ -18,13 +26,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
-      
+    <html lang="en" className={caveat.variable}>
       <body className={inter.className}>{children}</body>
     </html>
   )
 }
-
-
-
-import './globals.css'

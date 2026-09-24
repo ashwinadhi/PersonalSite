@@ -5,6 +5,7 @@ module.exports = {
     "./pages/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
     "./app/**/*.{ts,tsx}",
+    "./lib/**/*.{ts,tsx}",
     "./src/**/*.{ts,tsx}",
     "*.{js,ts,jsx,tsx,mdx}",
   ],
@@ -17,7 +18,27 @@ module.exports = {
       },
     },
     extend: {
+      fontFamily: {
+        hand: ["var(--font-hand)", "cursive"],
+      },
       colors: {
+        navy: {
+          DEFAULT: "#0E1C2F",
+          deep: "#08131F",
+          soft: "#1A334C",
+        },
+        paper: {
+          DEFAULT: "#F4F0E8",
+          pure: "#FBF9F5",
+        },
+        ink: "#142033",
+        mist: "#5C6A7A",
+        line: "#E3DCD2",
+        lagoon: {
+          DEFAULT: "#0C6478",
+          bright: "#8ED4E2",
+          soft: "#E5F4F7",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
