@@ -19,7 +19,7 @@ pipeline:
             shell: bash
             script: |-
               set -e
-              curl -fsSL https://nodejs.org/dist/latest-v18.x/node-v18.20.5-linux-x64.tar.xz -o /tmp/node.tar.xz
+              curl -fsSL https://nodejs.org/dist/v18.20.5/node-v18.20.5-linux-x64.tar.xz -o /tmp/node.tar.xz
               sudo rm -rf /opt/node
               sudo mkdir -p /opt/node
               sudo tar -xf /tmp/node.tar.xz -C /opt/node --strip-components=1
